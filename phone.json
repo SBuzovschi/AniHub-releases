@@ -1,8 +1,8 @@
 {
-  "versionCode": 9,
-  "versionName": "1.6.0",
-  "url": "https://github.com/SBuzovschi/AniHub-releases/releases/download/phone-v1.6.0/AniHub-1.6.0.apk",
+  "versionCode": 10,
+  "versionName": "1.6.1",
+  "url": "https://github.com/SBuzovschi/AniHub-releases/releases/download/phone-v1.6.1/AniHub-1.6.1.apk",
   "size": 112225014,
-  "sha256": "49f0838a73df0b7761c1e90f3e83d217180f3cd7d630b8e481e40315c99ba356",
-  "notes": "Обновления по воздуху: проверка версии и установка по кнопке"
+  "sha256": "37beff6c299f564f515d3398a98da05d9ab501628ec171f3aebdc6c2003980d4",
+  "notes": "Тестовое обновление: проверка установки из приложения"
 }
