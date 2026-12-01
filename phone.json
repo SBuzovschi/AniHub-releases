@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "1.6.1",
-  "url": "https://github.com/SBuzovschi/AniHub-releases/releases/download/phone-v1.6.1/AniHub-1.6.1.apk",
-  "size": 112225014,
-  "sha256": "37beff6c299f564f515d3398a98da05d9ab501628ec171f3aebdc6c2003980d4",
-  "notes": "Тестовое обновление: проверка установки из приложения"
+  "versionCode": 11,
+  "versionName": "1.6.2",
+  "url": "https://github.com/SBuzovschi/AniHub-releases/releases/download/phone-v1.6.2/AniHub-1.6.2.apk",
+  "size": 112239402,
+  "sha256": "0834d0fd57711e21b31f48a3b8460e6c6c987570001eaab292907eb302b5b4c4",
+  "notes": "Переключение качества при ошибке, жанры, ручной выбор источника, AniDub находит «ТВ-1»"
 }
