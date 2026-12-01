@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "1.2.1",
-  "url": "https://github.com/SBuzovschi/AniHub-releases/releases/download/tv-v1.2.1/AniHubTV-1.2.1.apk",
-  "size": 112482574,
-  "sha256": "9ae0ccab3ce33e726d3d1eee8c7c60e43213049b4d71b1b2422a3adb2156a9b4",
-  "notes": "Тестовое обновление: проверка установки из приложения"
+  "versionCode": 7,
+  "versionName": "1.2.2",
+  "url": "https://github.com/SBuzovschi/AniHub-releases/releases/download/tv-v1.2.2/AniHubTV-1.2.2.apk",
+  "size": 112490102,
+  "sha256": "86bdc95e4f78e1efd7f493613f23326a079799a4fdc825685f2256322bf974d3",
+  "notes": "Переключение качества при ошибке, жанры, ручной выбор источника, AniDub находит «ТВ-1»"
 }
