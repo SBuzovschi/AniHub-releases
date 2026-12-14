@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "1.2.3",
-  "url": "https://github.com/SBuzovschi/AniHub-releases/releases/download/tv-v1.2.3/AniHubTV-1.2.3.apk",
-  "size": 112490786,
-  "sha256": "9109e9c0ee6891becc7aa34e117a9f4212b0a6e9143d2b723fe824f0ba33cc50",
-  "notes": "Исправлен фокус кнопок плеера: «Следующая серия» и «Пропустить» получают фокус с первого нажатия"
+  "versionCode": 9,
+  "versionName": "1.2.4",
+  "url": "https://github.com/SBuzovschi/AniHub-releases/releases/download/tv-v1.2.4/AniHubTV-1.2.4.apk",
+  "size": 112494474,
+  "sha256": "7b095261167ecfb808c2fae87e28c9b3542b2c7f5d4ddb9cf9dded56b72e5547",
+  "notes": "Боковое меню как на телефоне: Онгоинги, Топ, По сезонам, Жанры, Избранное, Мои списки, История, Плагины, Настройки."
 }
