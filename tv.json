@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "1.2.2",
-  "url": "https://github.com/SBuzovschi/AniHub-releases/releases/download/tv-v1.2.2/AniHubTV-1.2.2.apk",
-  "size": 112490102,
-  "sha256": "86bdc95e4f78e1efd7f493613f23326a079799a4fdc825685f2256322bf974d3",
-  "notes": "Переключение качества при ошибке, жанры, ручной выбор источника, AniDub находит «ТВ-1»"
+  "versionCode": 8,
+  "versionName": "1.2.3",
+  "url": "https://github.com/SBuzovschi/AniHub-releases/releases/download/tv-v1.2.3/AniHubTV-1.2.3.apk",
+  "size": 112490786,
+  "sha256": "9109e9c0ee6891becc7aa34e117a9f4212b0a6e9143d2b723fe824f0ba33cc50",
+  "notes": "Исправлен фокус кнопок плеера: «Следующая серия» и «Пропустить» получают фокус с первого нажатия"
 }
