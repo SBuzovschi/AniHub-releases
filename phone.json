@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "1.6.3",
-  "url": "https://github.com/SBuzovschi/AniHub-releases/releases/download/phone-v1.6.3/AniHub-1.6.3.apk",
-  "size": 112244786,
-  "sha256": "a13b1ba3c20c393f284ccdcf7a78c74a5f1a824b960f1052a4d31287562efa5f",
-  "notes": "В плеере скрываются строка состояния и панель навигации — остаётся только картинка."
+  "versionCode": 13,
+  "versionName": "1.6.4",
+  "url": "https://github.com/SBuzovschi/AniHub-releases/releases/download/phone-v1.6.4/AniHub-1.6.4.apk",
+  "size": 112248910,
+  "sha256": "bd6b05f9a0e5157052772016a2dc950fc3d1b08d65f6d76b14e5a8efab982449",
+  "notes": "Кнопки «Предыдущая серия» и «Следующая серия» в плеере."
 }
