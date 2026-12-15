@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "1.2.5",
-  "url": "https://github.com/SBuzovschi/AniHub-releases/releases/download/tv-v1.2.5/AniHubTV-1.2.5.apk",
-  "size": 112495186,
-  "sha256": "b3eb1789b4b5131caea17b4142ac942a9d9aa8267a7ee9a0fbb0ce98db4db9c8",
-  "notes": "Кнопки −10/+10 с в панели плеера; перемотка с пульта работает, когда выбор на паузе или пропуске опенинга."
+  "versionCode": 11,
+  "versionName": "1.2.6",
+  "url": "https://github.com/SBuzovschi/AniHub-releases/releases/download/tv-v1.2.6/AniHubTV-1.2.6.apk",
+  "size": 112499090,
+  "sha256": "664e7f4296010729a8aeb05e846ba197ddbcccd55b98ffa313cea83845aecbc3",
+  "notes": "Кнопки «Предыдущая серия» и «Следующая серия» в панели плеера."
 }
